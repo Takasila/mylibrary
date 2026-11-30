@@ -22546,5 +22546,25 @@
     "category": "Belletristik",
     "genre": "Krimi & Thriller",
     "rating": null
+  },
+  {
+    "title": "Adieu",
+    "subtitle": "",
+    "authors": [
+      "Balzac, Honoré de"
+    ],
+    "isbn": "",
+    "series": "",
+    "volume": "",
+    "publishedDate": "",
+    "description": "Bei einem Jagdausflug stoßen zwei Männer auf ein altes Herrenhaus, in dem eine geheimnisvolle, geistig verwirrte Frau lebt. Ihre psychische Verfassung geht auf den katastrophalen Rückzug der Grande Armée aus Russland (1812) – insbesondere den dramatischen Übergang über die Beresina – sowie Trennung und Gefangenschaft zurück. Ein ihr nahestehender Mann versucht, durch eine nachgestellte Umgebung ihre Erinnerung und ihr Bewusstsein zurückzuholen.",
+    "thumbnail": "https://pictures.abebooks.com/isbn/9782253136798-us._FMavif_.jpg",
+    "read": true,
+    "pageCount": "",
+    "tags": [],
+    "addedAt": 1796077698316,
+    "category": "Belletristik",
+    "genre": "Klassiker",
+    "rating": 4
   }
 ]
